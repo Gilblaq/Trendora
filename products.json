@@ -10,7 +10,10 @@
       "category": "Gadgets",
       "source": "Jumia",
       "affiliateUrl": "https://jmia.io/LrqMnM5",
-      "approvedContent": true
+      "approvedContent": true,
+      "priceGhs": 950,
+      "originalPriceGhs": 1250,
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/55/3307003/1.jpg?7339="
     },
     {
       "id": "ruioo-s25-ultra-blue",
@@ -19,7 +22,10 @@
       "category": "Gadgets",
       "source": "Jumia",
       "affiliateUrl": "https://jmia.io/URcwhX4",
-      "approvedContent": true
+      "approvedContent": true,
+      "priceGhs": 950,
+      "originalPriceGhs": 1250,
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/27/2348003/1.jpg?5793="
     },
     {
       "id": "oraimo-boompop-lite",
@@ -29,7 +35,9 @@
       "source": "Jumia",
       "affiliateUrl": "https://jmia.io/XAN3tS2",
       "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/83/2677972/1.jpg?0136=",
-      "approvedContent": true
+      "approvedContent": true,
+      "priceGhs": 200,
+      "originalPriceGhs": 354
     },
     {
       "id": "oraimo-nanoshield-tshirt",
@@ -39,7 +47,9 @@
       "source": "Jumia",
       "affiliateUrl": "https://jmia.io/iDpxteR",
       "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/88/5817003/1.jpg?2641=",
-      "approvedContent": true
+      "approvedContent": true,
+      "priceGhs": 95,
+      "originalPriceGhs": 238
     },
     {
       "id": "delron-two-burner-hotplate",
@@ -48,8 +58,10 @@
       "category": "Home",
       "source": "Jumia",
       "affiliateUrl": "https://jmia.io/1u05HXh",
-      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/680x680/filters%3Afill%28white%29/product/54/5408461/1.jpg?7444=",
-      "approvedContent": true
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/680x680/filters%3Afill%28white%29/product/23/876143/1.jpg?1266=",
+      "approvedContent": true,
+      "priceGhs": 171,
+      "originalPriceGhs": 250
     },
     {
       "id": "infinix-smart-20",
@@ -58,7 +70,10 @@
       "category": "Gadgets",
       "source": "Jumia",
       "affiliateUrl": "https://jmia.io/dGVkKcn",
-      "approvedContent": true
+      "approvedContent": true,
+      "priceGhs": 1659,
+      "originalPriceGhs": 2000,
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/27/2348003/1.jpg?5793="
     },
     {
       "id": "curren-womens-watch-jewellery-set",
@@ -67,7 +82,10 @@
       "category": "Jewellery",
       "source": "Jumia",
       "affiliateUrl": "https://jmia.io/K3kdHgZ",
-      "approvedContent": true
+      "approvedContent": true,
+      "priceGhs": 450,
+      "originalPriceGhs": 550,
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/21/0249003/1.jpg?2996="
     }
   ]
 }
