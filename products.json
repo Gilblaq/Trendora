@@ -2,5 +2,84 @@
   "model": "jumia_jforce_affiliate",
   "currency": "GHS",
   "storeLink": "https://jforce.jumia.com.gh/s/OZ0viiU",
-  "products": []
+  "products": [
+    {
+      "id": "ruioo-s25-ultra-black",
+      "name": "Ruioo S25 Ultra Smartphone – Black, 8GB RAM + 128GB",
+      "description": "6.8-inch Android smartphone. This is a Ruioo-branded device, not a Samsung Galaxy S25 Ultra.",
+      "category": "Gadgets",
+      "source": "Jumia",
+      "affiliateUrl": "https://jmia.io/LrqMnM5",
+      "priceGhs": 950,
+      "originalPriceGhs": 1250,
+      "approvedContent": true
+    },
+    {
+      "id": "ruioo-s25-ultra-blue",
+      "name": "Ruioo S25 Ultra Android Smartphone – Blue, 8GB RAM + 128GB",
+      "description": "6.8-inch Android smartphone. This is a Ruioo-branded device, not a Samsung Galaxy S25 Ultra.",
+      "category": "Gadgets",
+      "source": "Jumia",
+      "affiliateUrl": "https://jmia.io/URcwhX4",
+      "priceGhs": 950,
+      "originalPriceGhs": 1250,
+      "approvedContent": true
+    },
+    {
+      "id": "oraimo-boompop-lite",
+      "name": "Oraimo BoomPop Lite Wireless Headphones",
+      "description": "Over-ear wireless headphones with ENC, Bluetooth 5.3, USB-C charging and advertised playtime up to 65 hours.",
+      "category": "Gadgets",
+      "source": "Jumia",
+      "affiliateUrl": "https://jmia.io/XAN3tS2",
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/83/2677972/1.jpg?0136=",
+      "priceGhs": 200,
+      "originalPriceGhs": 354,
+      "approvedContent": true
+    },
+    {
+      "id": "oraimo-nanoshield-tshirt",
+      "name": "Oraimo NanoShield Oil & Water-Repellent T-Shirt – Grey",
+      "description": "100% cotton T-shirt with a surface-repellent finish. Available sizes and stock may vary.",
+      "category": "Fashion",
+      "source": "Jumia",
+      "affiliateUrl": "https://jmia.io/iDpxteR",
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/150x150/filters%3Afill%28white%29/product/88/5817003/1.jpg?2641=",
+      "priceGhs": 95,
+      "originalPriceGhs": 238,
+      "approvedContent": true
+    },
+    {
+      "id": "delron-two-burner-hotplate",
+      "name": "Delron 2-Burner Electric Hot Plate – 2000W",
+      "description": "Two-burner electric hot plate with thermostat control and indicator lights. Listing shows the white version.",
+      "category": "Home",
+      "source": "Jumia",
+      "affiliateUrl": "https://jmia.io/1u05HXh",
+      "imageUrl": "https://gh.jumia.is/unsafe/fit-in/680x680/filters%3Afill%28white%29/product/54/5408461/1.jpg?7444=",
+      "priceGhs": 171,
+      "originalPriceGhs": 250,
+      "approvedContent": true
+    },
+    {
+      "id": "infinix-smart-20",
+      "name": "Infinix Smart 20 – 128GB, 4GB RAM",
+      "description": "6.78-inch phone with 50MP rear camera, 8MP selfie camera and 5,200mAh battery. Jumia listing showed a flash-sale price; check the live listing for the current price and stock.",
+      "category": "Gadgets",
+      "source": "Jumia",
+      "affiliateUrl": "https://jmia.io/dGVkKcn",
+      "approvedContent": true
+    },
+    {
+      "id": "curren-womens-watch-jewellery-set",
+      "name": "Curren Women's Watch & Jewellery Gift Set – Gold",
+      "description": "Quartz wristwatch with matching bracelet, necklace and earrings. Listing currently has no customer ratings.",
+      "category": "Jewellery",
+      "source": "Jumia",
+      "affiliateUrl": "https://jmia.io/K3kdHgZ",
+      "priceGhs": 450,
+      "originalPriceGhs": 550,
+      "approvedContent": true
+    }
+  ]
 }
