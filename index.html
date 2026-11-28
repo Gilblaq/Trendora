@@ -56,10 +56,12 @@ function makeCard(p){
  const tag=document.createElement("span");tag.className="tag";tag.textContent=(p.category||"Other").toUpperCase();
  const title=document.createElement("h3");title.textContent=p.name;
  const desc=document.createElement("p");desc.className="desc";desc.textContent=p.description;
- const price=document.createElement("div");price.className="price";price.textContent=(Number(p.priceGhs)>0)?"GH₵"+Number(p.priceGhs).toLocaleString("en-GH"):"Check today's price";
- const note=document.createElement("div");note.className="priceNote";note.textContent="Confirm live price and delivery on Jumia";
+ const price=document.createElement("div");price.className="price";price.textContent=(Number(p.priceGhs)>0)?"GH₵"+Number(p.priceGhs).toLocaleString("en-GH"):"Price unavailable";
+ const original=document.createElement("div");original.className="originalPrice";
+ if(Number(p.originalPriceGhs)>Number(p.priceGhs)){original.textContent="GH₵"+Number(p.originalPriceGhs).toLocaleString("en-GH");original.style.cssText="font-size:12px;color:#92847d;text-decoration:line-through;margin:0 0 5px";}
+ const note=document.createElement("div");note.className="priceNote";note.textContent="Jumia price checked 28 Nov 2026 · may change";
  const link=document.createElement("a");link.className="btn";link.href=p.affiliateUrl;link.target="_blank";link.rel="sponsored noopener noreferrer";link.textContent="Shop on Jumia ↗";
- body.append(tag,title,desc,price,note,link);card.append(photo,body);return card;
+ body.append(tag,title,desc,price,original,note,link);card.append(photo,body);return card;
 }
 function render(){
  const term=document.getElementById("search").value.trim().toLowerCase();
